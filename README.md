@@ -1,142 +1,49 @@
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:2b1055,50:d86c9b,100:ffb7c5&height=220&section=header&text=%20Savini%20Nimhari%20&fontSize=55&fontAlignY=35&animation=twinkling&fontColor=ffffff&desc=こんにちは!%20%7C%20Software%20Engineering%20Undergraduate%20%7C%20Full-Stack%20Developer&descAlignY=58&descSize=18" width="100%" alt="Header"/>
-</div>
 
-<h3 align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=24&pause=1000&color=FF7EB3&center=true&vCenter=true&width=600&lines=Full-Stack+Developer+in+Progress;🎐+Tech+%26+Design+Enthusiast;🌸+Software+Engineering+Undergraduate;⛩️+Learning+Japanese" alt="Typing SVG" />
-</h3>
+<p><img src="./assets/hero.svg" width="100%" alt="Savini Nimhari, full-stack developer in progress and software engineering undergraduate at LNBTI" /></p>
 
-<div align="center">
-  <img src="https://img.shields.io/badge/GitHub-PRO-FF7EB3?style=for-the-badge&logo=github&logoColor=white&labelColor=2b1055" alt="GitHub Pro" />
-  <img src="https://komarev.com/ghpvc/?username=SaviniNimhari&label=Profile%20Views&color=ff7eb3&style=for-the-badge" alt="profile views" />
-  <a href="https://www.linkedin.com/in/savini-peramuna" target="_blank">
-    <img src="https://img.shields.io/badge/LinkedIn-Savini_Peramuna-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="linkedin" />
-  </a>
-  <a href="mailto:savinimhari@gmail.com">
-    <img src="https://img.shields.io/badge/Gmail-Contact_Me-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="email" />
-  </a>
-  <a href="mailto:savini.bsc.se05@edu.lnbti.lk">
-    <img src="https://img.shields.io/badge/University_Mail-LNBTI-8A2BE2?style=for-the-badge&logo=protonmail&logoColor=white" alt="university email" />
-  </a>
-</div>
+<a href="https://www.linkedin.com/in/savini-peramuna"><img src="./assets/link-linkedin.svg" width="190" alt="LinkedIn" /></a>
+<a href="mailto:savinimhari@gmail.com"><img src="./assets/link-email.svg" width="190" alt="Email" /></a>
+<a href="mailto:savini.bsc.se05@edu.lnbti.lk"><img src="./assets/link-uni.svg" width="190" alt="University mail" /></a>
 
-<br>
+<h3 align="left">About me · 自己紹介</h3>
 
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=rect&color=0:2b1055,50:ff7eb3,100:ffb7c5&height=3" width="100%" />
+<p><img src="./assets/about.svg" width="100%" alt="Studying: BSc (Hons) in Software Engineering, Lanka Nippon BizTech Institute (LNBTI). Experience: 4+ years working directly with clients, Insurance advisory and digital marketing. Exploring: AI/ML engineering and software testing, Azure cloud and hybrid mobile apps" /></p>
+
+<h3 align="left">Projects · 作品</h3>
+
+<img src="./assets/work-shanghai.svg" width="400" alt="Shanghai Dragon: QR ordering for a restaurant, with six staff roles and live billing. Built with React, Node.js, PostgreSQL" />
+<img src="./assets/work-eventnest.svg" width="400" alt="EventNest: Event marketplace for many vendors, with escrow payments. Built with React, Node.js, Prisma" />
+<a href="https://github.com/SaviniNimhari/MediChannel-Hospital-System"><img src="./assets/work-medichannel.svg" width="400" alt="MediChannel: Hospital portal for finding doctors and booking appointments. Built with React, Express, PostgreSQL" /></a>
+<a href="https://github.com/SaviniNimhari/Smart-Life-Academy-App"><img src="./assets/work-smartlife.svg" width="400" alt="Smart Life Academy: Learning app that joins native Android and Flutter. Built with Kotlin, Flutter, Supabase" /></a>
+<img src="./assets/work-slacademy.svg" width="400" alt="SL Academy: Institute portal for students, teachers and staff. Built with Laravel, MySQL, Tailwind CSS" />
+<img src="./assets/work-fintracker.svg" width="400" alt="FinTracker: Desktop budget tracker with overspend warnings. Built with C#, WinForms, MySQL" />
+
+**Also on GitHub:** [ExamPro](https://github.com/SaviniNimhari/ExamPro), an exam management system in C++ · [All repositories](https://github.com/SaviniNimhari?tab=repositories)
+
+<h3 align="left">Languages I speak · 言語</h3>
+
+<p><img src="./assets/languages.svg" width="100%" alt="Sinhala, native. English, professional. Japanese, Level 5 at LNBTI. French, elementary." /></p>
+
+<h3 align="left">Skills · 技術</h3>
+
+<p><img src="./assets/skills.svg" width="100%" alt="Code: JavaScript, TypeScript, Python, Java, C#, PHP, Kotlin, Dart; Web: React, Next.js, Angular, Node.js, Express, Laravel; Apps: Flutter, Jetpack Compose, Android Studio, WinForms; Data: PostgreSQL, MySQL, MongoDB, Prisma, Supabase; Tools: Azure, Git, Postman, Figma" /></p>
+
+<h3 align="left">Certificates · 資格</h3>
+
+<p><img src="./assets/certificates.svg" width="100%" alt="AI/ML Engineer, Stages 1, 2 and 3, SLIIT; Azure Essentials, Professional Certificate, Microsoft and LinkedIn; MongoDB Node.js, Developer Path, MongoDB University; Software QA, Introduction, University of Moratuwa; Python and web, Full-stack track, University of Moratuwa; Project planning, Creating the WBS, Coursera" /></p>
+
+<h3 align="left">Contributions · 活動</h3>
+
+<p>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/SaviniNimhari/SaviniNimhari/output/snake-dark.svg" />
+  <img src="https://raw.githubusercontent.com/SaviniNimhari/SaviniNimhari/output/snake.svg" width="100%" alt="Snake eating my GitHub contributions" />
+</picture>
 </p>
 
-### 🌸 About Me • 自己紹介
+<img src="https://streak-stats.demolab.com?user=SaviniNimhari&background=22142E&border=43294F&border_radius=20&stroke=43294F&ring=FF7EB3&fire=F5C873&currStreakLabel=FFC4D3&currStreakNum=FFF4F6&sideNums=FFF4F6&sideLabels=EBDCEA&dates=D9C6DA&card_width=840" width="100%" alt="GitHub contribution streak" />
 
-<img src="https://raw.githubusercontent.com/MicaelliMedeiros/micaellimedeiros/master/image/computer-illustration.png" width="320px" align="right" alt="Coding Illustration">
+<p><a href="mailto:savinimhari@gmail.com"><img src="./assets/thanks.svg" width="100%" alt="ありがとうございます. Thank you for visiting. Say hello any time." /></a></p>
 
-I’m a **Software Engineering Undergraduate (BSc Hons)** at **Lanka Nippon BizTech Institute (LNBTI)** with hands-on experience engineering full-stack web, mobile, and desktop applications[cite: 1]. Alongside my technical journey, I bring **4+ years of client-facing leadership** in insurance advisory and digital marketing, and I am actively advancing my **Japanese language skills** to thrive in both Sri Lankan and Japan-based tech ecosystems[cite: 1].
-
-<div align="center">
-
-  <!-- Visual Skill Icons Row -->
-  <p align="center">
-    <img src="https://skillicons.dev/icons?i=js,ts,py,java,cs,c,cpp,php,kotlin,dart&theme=dark" alt="Languages" />
-    <br/>
-    <img src="https://skillicons.dev/icons?i=react,nextjs,angular,nodejs,express,laravel,tailwind,bootstrap,flutter,androidstudio&theme=dark" alt="Frameworks" />
-    <br/>
-    <img src="https://skillicons.dev/icons?i=postgres,mysql,mongodb,prisma,supabase,sqlite,azure,git,postman,figma&theme=dark" alt="Databases and Tools" />
-  </p>
-
-#### 🌸 Programming Languages
-<img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" />
-<img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" />
-<img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" />
-<img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white" />
-<img src="https://img.shields.io/badge/C%23-239120?style=for-the-badge&logo=csharp&logoColor=white" />
-<img src="https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white" />
-<img src="https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white" />
-<img src="https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white" />
-<img src="https://img.shields.io/badge/Kotlin-7F52FF?style=for-the-badge&logo=kotlin&logoColor=white" />
-<img src="https://img.shields.io/badge/Dart-0175C2?style=for-the-badge&logo=dart&logoColor=white" />
-
-#### 💮 Frontend & Backend Web Development
-<img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" />
-<img src="https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white" />
-<img src="https://img.shields.io/badge/Angular-DD0031?style=for-the-badge&logo=angular&logoColor=white" />
-<img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white" />
-<img src="https://img.shields.io/badge/Express.js-000000?style=for-the-badge&logo=express&logoColor=white" />
-<img src="https://img.shields.io/badge/Laravel_12-FF2D20?style=for-the-badge&logo=laravel&logoColor=white" />
-<img src="https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=for-the-badge&logo=tailwind-css&logoColor=white" />
-<img src="https://img.shields.io/badge/Bootstrap-563D7C?style=for-the-badge&logo=bootstrap&logoColor=white" />
-<img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" />
-<img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" />
-
-#### 🎐 Mobile & Desktop Development
-<img src="https://img.shields.io/badge/Flutter-02569B?style=for-the-badge&logo=flutter&logoColor=white" />
-<img src="https://img.shields.io/badge/Jetpack_Compose-4285F4?style=for-the-badge&logo=jetpackcompose&logoColor=white" />
-<img src="https://img.shields.io/badge/Android_Studio-3DDC84?style=for-the-badge&logo=android-studio&logoColor=white" />
-<img src="https://img.shields.io/badge/.NET_WinForms-512BD4?style=for-the-badge&logo=dotnet&logoColor=white" />
-
-#### 🏮 Databases, Cloud & Tools
-<img src="https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white" />
-<img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" />
-<img src="https://img.shields.io/badge/MongoDB-4EA94B?style=for-the-badge&logo=mongodb&logoColor=white" />
-<img src="https://img.shields.io/badge/Prisma_ORM-2D3748?style=for-the-badge&logo=prisma&logoColor=white" />
-<img src="https://img.shields.io/badge/Supabase-3ECF8E?style=for-the-badge&logo=supabase&logoColor=white" />
-<img src="https://img.shields.io/badge/SQLite-003B57?style=for-the-badge&logo=sqlite&logoColor=white" />
-<img src="https://img.shields.io/badge/Microsoft_Azure-0078D4?style=for-the-badge&logo=microsoftazure&logoColor=white" />
-<img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" />
-<img src="https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white" />
-<img src="https://img.shields.io/badge/Figma-F24E1E?style=for-the-badge&logo=figma&logoColor=white" />
-
-</div>
-
-<br>
-
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=rect&color=0:2b1055,50:ff7eb3,100:ffb7c5&height=3" width="100%" />
-</p>
-
-### 📊 GitHub Analytics & Activity • 統計データ
-
-
-<!-- Reliable Summary Cards: Profile Overview, Top Languages & Stats (Radical/Sakura Theme) -->
-<div align="center">
-  <img height="175em" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=SaviniNimhari&theme=radical" alt="Savini's GitHub Stats" />
-  <img height="175em" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=SaviniNimhari&theme=radical" alt="Top Languages" />
-</div>
-
-<!-- Your Working Sakura Streak Card -->
-<div align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=SaviniNimhari&hide_border=true&background=160F29&stroke=FF7EB3&ring=FF7EB3&fire=FFB7C5&currStreakLabel=FF7EB3&sideLabels=FFB7C5&currStreakNum=FFFFFF&sideNums=FFFFFF&dates=D8B4E2" alt="GitHub Streak" />
-</div>
-
-
-
-<br>
-<!-- Animated Contribution Snake (Worm Going Around) -->
-<div align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/platane/snk/output/github-contribution-grid-snake-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/platane/snk/output/github-contribution-grid-snake.svg" />
-    <img alt="github contribution grid snake" src="https://raw.githubusercontent.com/platane/snk/output/github-contribution-grid-snake-dark.svg" width="100%" />
-  </picture>
-</div>
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=rect&color=0:ffb7c5,50:ff7eb3,100:2b1055&height=3" width="100%" />
-</p>
-
-### 🌐 Let's Connect! • 連絡先
-
-<div align="center">
-  <a href="https://www.linkedin.com/in/savini-peramuna" target="_blank">
-    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
-  </a>
-  <a href="mailto:savinimhari@gmail.com" target="_blank"> 
-    <img src="https://img.shields.io/badge/Email-FF7EB3?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail" />
-  </a>
-  <a href="https://github.com/SaviniNimhari" target="_blank"> 
-    <img src="https://img.shields.io/badge/GitHub_PRO-2b1055?style=for-the-badge&logo=github&logoColor=FFB7C5" alt="GitHub" />
-  </a>
-</div>
-
-<div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:2b1055,50:d86c9b,100:ffb7c5&height=130&section=footer&text=ありがとうございます%20•%20Thank%20You%20for%20Visiting!&fontSize=20&fontColor=ffffff&fontAlignY=65" width="100%" alt="Footer" />
-  <h6>🌸 Designed & Coded with ❤️ by Savini Nimhari Peramuna 🌸</h6>
 </div>
